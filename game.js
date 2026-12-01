@@ -140,6 +140,8 @@ function drawPlayer() {
         ctx.strokeStyle = "rgba(0, 234, 255, 0.65)";
         ctx.lineWidth = 3;
         ctx.stroke();
+        ctx.shadowBlur=15;
+        ctx.shadowColor="00eaff";
     }
 
     // Car body
