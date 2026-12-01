@@ -192,6 +192,12 @@ function movePlayer() {
     if (keys["arrowdown"] || keys["s"]) {
         player.y += player.speed;
     }
+    if (keys["shift"]){
+        player.speed=8;
+    }
+    else{
+        player.speed=6;
+    }
 
     player.x = Math.max(65, Math.min(415 - player.width, player.x));
     player.y = Math.max(10, Math.min(HEIGHT - player.height - 10, player.y));
@@ -212,7 +218,8 @@ function createObstacle() {
         x: Math.min(x, 385),
         y: -70,
         width: 35,
-        height: 45
+        height: 45,
+        speed: 2 + Math.random() * 3
     });
 }
 
@@ -245,7 +252,7 @@ function drawObstacles() {
         ctx.fillStyle = "#ff3b55";
 
         if (gameRunning && !paused) {
-            obstacle.y += speed;
+            obstacle.y += speed + obstacle.speed;
         }
     });
 }
