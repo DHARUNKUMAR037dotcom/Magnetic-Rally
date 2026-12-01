@@ -102,7 +102,7 @@ canvas {
 }
 
 button {
-    background: #00d9ff;
+    background: linear-gradient(45deg,#00d9ff,#0077ff);
     color: #06101d;
     border: none;
     padding: 14px 30px;
@@ -110,7 +110,8 @@ button {
     font-weight: bold;
     border-radius: 8px;
     cursor: pointer;
-    transition: 0.2s;
+    transition: 0.3s;
+    box-shadow: 0 0 15px #00d9ff;
 }
 
 button:hover {
