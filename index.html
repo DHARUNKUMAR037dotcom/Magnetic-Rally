@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magnetic Rally</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <header>
+            <h1>🧲 MAGNETIC RALLY</h1>
+            <p>Feel the power of magnetic racing!</p>
+        </header>
+
+        <div class="dashboard">
+            <div class="stat">
+                <span>SCORE</span>
+                <strong id="score">0</strong>
+            </div>
+            <div class="stat">
+                <span>ENERGY</span>
+                <strong id="energy">0</strong>
+            </div>
+            <div class="stat">
+                <span>BEST</span>
+                <strong id="best">0</strong>
+            </div>
+        </div>
+
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas" width="480" height="720"></canvas>
+
+            <div id="overlay" class="overlay">
+                <h2 id="overlayTitle">MAGNETIC RALLY</h2>
+                <p id="overlayMessage">
+                    Race, collect energy and avoid obstacles!
+                </p>
+                <button id="startButton">START GAME</button>
+            </div>
+        </div>
+
+        <div class="controls-info">
+            <p>⬅ ➡ ⬆ ⬇ Move</p>
+            <p>SPACE Magnetic Power</p>
+            <p>P Pause</p>
+        </div>
+
+        <footer>
+            <p>MAGNETIC RALLY | 2D ARCADE GAME</p>
+        </footer>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
