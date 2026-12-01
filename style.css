@@ -6,8 +6,8 @@
 }
 
 body {
-    background: #080b18;
-    color: white;
+    background: #080818;
+    color: red;
     font-family: Arial, sans-serif;
     min-height: 100vh;
     display: flex;
@@ -22,7 +22,7 @@ body {
 }
 
 header h1 {
-    color: #00eaff;
+    color: #e5ff00;
     font-size: 30px;
     letter-spacing: 3px;
     text-shadow: 0 0 15px #00eaff;
