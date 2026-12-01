@@ -221,7 +221,10 @@ function createOrb() {
 
 // Draw obstacles
 function drawObstacles() {
-    ctx.fillStyle = "#ff3b55";
+    const obstacleColors=["#ff3b55","#ff8800","#ff00aa"];
+    obstacles.forEach((obstacle,index) => {
+        ctx.fillstyle=obstacleColors[index % obstacleColors.length];
+    })
 
     obstacles.forEach(obstacle => {
         ctx.fillRect(
