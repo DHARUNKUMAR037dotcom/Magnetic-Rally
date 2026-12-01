@@ -107,6 +107,12 @@ function drawRoad() {
     ctx.moveTo(425, 0);
     ctx.lineTo(425, HEIGHT);
     ctx.stroke();
+    ctx.fillStyle = "#00eaff";
+
+    for(let i=0;i<HEIGHT;i += 80){
+        ctx.fillRect(25, i, 8, 25);
+        ctx.fillRect(447, i, 8, 25);
+    }
 
     // Moving road lines
     ctx.fillStyle = "#d5dbea";
