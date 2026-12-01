@@ -1,0 +1,146 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: radial-gradient(circle,#172554,#080818);
+    color: red;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 520px;
+    text-align: center;
+}
+
+header h1 {
+    color: #00eaff;
+    font-size: 30px;
+    letter-spacing: 3px;
+    text-shadow: 0 0 15px #00eaff;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #aab5d5;
+    margin-bottom: 20px;
+}
+
+.dashboard {
+    display: flex;
+    justify-content: space-around;
+    background: #151c35;
+    border: 1px solid #263b64;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 12px;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.stat span {
+    color: #8da4c9;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.stat strong {
+    color: #00eaff;
+    font-size: 22px;
+}
+
+.canvas-wrapper {
+    position: relative;
+    width: 100%;
+    border: 3px solid #00eaff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 25px #007bff55;
+    background: #101522;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(4, 8, 24, 0.90);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 25px;
+}
+
+.overlay h2 {
+    color: #00eaff;
+    font-size: 30px;
+    text-shadow: 0 0 15px #00eaff;
+}
+
+.overlay p {
+    color: #c5d1ed;
+    line-height: 1.6;
+}
+
+button {
+    background: #00d9ff;
+    color: #06101d;
+    border: none;
+    padding: 14px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: white;
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #00eaff;
+}
+
+.controls-info {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    color: #aab5d5;
+    font-size: 12px;
+    margin: 15px 0;
+}
+
+footer {
+    color: #63718f;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-top: 15px;
+}
+
+@media (max-width: 400px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    .controls-info {
+        font-size: 10px;
+    }
+}
