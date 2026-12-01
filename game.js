@@ -66,7 +66,7 @@ startButton.addEventListener("click", startGame);
 function startGame() {
     score = 0;
     energy = 0;
-    speed = 4;
+    speed = 6;
     frame = 0;
 
     obstacles = [];
